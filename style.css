@@ -1,0 +1,40 @@
+.header{
+    background-color: black;
+    color: white;
+}
+.text{
+    text-align: center;
+}
+.hr{
+    height:5px;
+    background-color: black;
+}
+.header-color{
+    background-color: grey;
+}
+.center-links {
+  text-align: center;
+  margin: 16px 0;
+}
+.text-align{
+    text-align: left;
+}
+.table{
+    column-gap: normal;
+}
+.space-between1 {
+    margin-left: 850px; 
+}
+.space-between2{
+    margin-left: 805px; 
+}
+.space-between {
+    margin-left: 750px; 
+}
+.space-between3 {
+    margin-left: 666px; 
+}
+.table th, table td {
+  padding: 12px 92px; /* 12px top/bottom, 92px left/right */
+  text-align: left;
+}
