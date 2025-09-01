@@ -35,6 +35,6 @@
     margin-left: 666px; 
 }
 .table th, table td {
-  padding: 12px 102px; /* 12px top/bottom, 92px left/right */
+  padding: 12px 102px; 
   text-align: left;
 }
